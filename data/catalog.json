@@ -1,0 +1,10 @@
+{
+ "collections": [
+  {"id":"c1","name":"Basic dinner","emoji":"🥘","desc":"Easy, balanced weeknight dinners.","price":0,"free":true,"img":""},
+  {"id":"c2","name":"Basic snacks","emoji":"🥕","desc":"Quick bites that keep you going.","price":0,"free":true,"img":""},
+  {"id":"c3","name":"Breakfast","emoji":"🍳","desc":"Start the day with energy.","price":9.99,"free":false,"img":""},
+  {"id":"c4","name":"Desserts","emoji":"🍓","desc":"Sweet treats with lighter ingredients.","price":9.99,"free":false,"img":""},
+  {"id":"c5","name":"Smoothies","emoji":"🥤","desc":"Blend, sip, repeat.","price":6.99,"free":false,"img":""}
+ ],
+ "recipes": []
+}
