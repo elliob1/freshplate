@@ -2,7 +2,7 @@
 window.FP_CONFIG = {
   SUPABASE_URL: "https://YOUR-PROJECT.supabase.co",
   SUPABASE_ANON_KEY: "YOUR-ANON-KEY",
-  GH_OWNER: "your-github-username",
-  GH_REPO: "your-repo-name",
+  GH_OWNER: "elliob1",
+  GH_REPO: "freshplate",
   GH_BRANCH: "main"
 };
