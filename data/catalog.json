@@ -1,10 +1,185 @@
 {
  "collections": [
-  {"id":"c1","name":"Basic dinner","emoji":"🥘","desc":"Easy, balanced weeknight dinners.","price":0,"free":true,"img":""},
-  {"id":"c2","name":"Basic snacks","emoji":"🥕","desc":"Quick bites that keep you going.","price":0,"free":true,"img":""},
-  {"id":"c3","name":"Breakfast","emoji":"🍳","desc":"Start the day with energy.","price":9.99,"free":false,"img":""},
-  {"id":"c4","name":"Desserts","emoji":"🍓","desc":"Sweet treats with lighter ingredients.","price":9.99,"free":false,"img":""},
-  {"id":"c5","name":"Smoothies","emoji":"🥤","desc":"Blend, sip, repeat.","price":6.99,"free":false,"img":""}
+  {
+   "id": "c1",
+   "name": "Basic dinner",
+   "emoji": "🥘",
+   "desc": "Easy, balanced weeknight dinners.",
+   "price": 0,
+   "free": true,
+   "img": ""
+  },
+  {
+   "id": "c2",
+   "name": "Basic snacks",
+   "emoji": "🥕",
+   "desc": "Quick bites that keep you going.",
+   "price": 0,
+   "free": true,
+   "img": ""
+  },
+  {
+   "id": "c3",
+   "name": "Breakfast",
+   "emoji": "🍳",
+   "desc": "Start the day with energy.",
+   "price": 9.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "c4",
+   "name": "Desserts",
+   "emoji": "🍓",
+   "desc": "Sweet treats with lighter ingredients.",
+   "price": 9.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "c5",
+   "name": "Smoothies",
+   "emoji": "🥤",
+   "desc": "Blend, sip, repeat.",
+   "price": 6.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "imxfiaod3ko9z",
+   "name": "Chocolate Snacks",
+   "emoji": "🍽",
+   "desc": "Easy homemade chocolate snacks, from no-bake bites to fudgy brownie squares.",
+   "price": 0,
+   "free": true,
+   "img": "images/col-imxfiaod3ko9z-mxfibqk1.jpg"
+  }
  ],
- "recipes": []
+ "recipes": [
+  {
+   "id": "imxfiaod3xnsz",
+   "cid": "imxfiaod3ko9z",
+   "title": "Chocolate Peanut Butter Energy Bites",
+   "time": "15 min + 30 min chilling",
+   "desc": "No-bake bites made with oats, peanut butter, cocoa and a little honey. Keep a batch in the fridge for an easy chocolate snack.",
+   "img": "",
+   "ing": [
+    "1 cup rolled oats",
+    "1/2 cup natural peanut butter",
+    "2 tablespoons unsweetened cocoa powder",
+    "2 tablespoons honey or maple syrup",
+    "1 tablespoon chia seeds",
+    "1 teaspoon vanilla extract",
+    "1 to 2 tablespoons milk, as needed"
+   ],
+   "steps": [
+    "Add the oats, peanut butter, cocoa, honey, chia seeds and vanilla to a bowl.",
+    "Stir until the mixture holds together. Add milk a little at a time if it seems too dry.",
+    "Roll into 12 small balls with clean hands.",
+    "Refrigerate for 30 minutes to firm up.",
+    "Store covered in the refrigerator."
+   ]
+  },
+  {
+   "id": "imxfiaod3klkm",
+   "cid": "imxfiaod3ko9z",
+   "title": "Chocolate-Covered Fruit and Nut Bites",
+   "time": "20 min + 20 min chilling",
+   "desc": "Little clusters of dark chocolate, crunchy nuts and chewy dried fruit. They are easy to customize with whatever toppings you have.",
+   "img": "",
+   "ing": [
+    "150 g dark chocolate, chopped",
+    "1/3 cup chopped almonds",
+    "1/4 cup dried cranberries",
+    "2 tablespoons pumpkin seeds",
+    "1 tablespoon unsweetened coconut flakes"
+   ],
+   "steps": [
+    "Line a tray with baking paper.",
+    "Melt the chocolate gently in the microwave in short bursts, stirring between each burst, or use a heatproof bowl over simmering water.",
+    "Stir in the almonds, cranberries and pumpkin seeds.",
+    "Spoon small clusters onto the prepared tray and sprinkle with coconut.",
+    "Chill for about 20 minutes, until firm.",
+    "Store in an airtight container in a cool place."
+   ]
+  },
+  {
+   "id": "imxfiaod366qg",
+   "cid": "imxfiaod3ko9z",
+   "title": "Fudgy Berry Brownie Squares",
+   "time": "35 min",
+   "desc": "Rich cocoa brownies with a soft centre and a bright berry finish. A simple homemade treat cut into snack-sized squares.",
+   "img": "",
+   "ing": [
+    "1/2 cup unsalted butter, melted",
+    "3/4 cup sugar",
+    "2 eggs",
+    "1 teaspoon vanilla extract",
+    "1/2 cup unsweetened cocoa powder",
+    "1/2 cup all-purpose flour",
+    "1/4 teaspoon salt",
+    "1/3 cup chopped strawberries or raspberries"
+   ],
+   "steps": [
+    "Heat the oven to 175 C and line an 8-inch square pan with baking paper.",
+    "Whisk the melted butter and sugar together, then whisk in the eggs and vanilla.",
+    "Fold in the cocoa, flour and salt just until combined.",
+    "Spread the batter in the pan and scatter the berries over the top.",
+    "Bake for 20 to 24 minutes, until the edges are set and the centre is still slightly soft.",
+    "Cool completely before cutting into squares."
+   ]
+  },
+  {
+   "id": "imxfiaod3u6ro",
+   "cid": "imxfiaod3ko9z",
+   "title": "No-Bake Chocolate Oat Snack Squares",
+   "time": "15 min + 1 hour chilling",
+   "desc": "Chewy chocolate oat squares held together with almond butter and maple syrup. No oven is needed, and they slice neatly after chilling.",
+   "img": "",
+   "ing": [
+    "1 1/2 cups rolled oats",
+    "1/2 cup almond butter or peanut butter",
+    "1/3 cup maple syrup",
+    "1/4 cup unsweetened cocoa powder",
+    "2 tablespoons melted coconut oil or butter",
+    "1 teaspoon vanilla extract",
+    "2 tablespoons mini dark chocolate chips",
+    "Pinch of salt"
+   ],
+   "steps": [
+    "Line a small square container or pan with baking paper.",
+    "Warm the nut butter and maple syrup together briefly until easy to stir.",
+    "Mix in the cocoa, melted coconut oil, vanilla and salt.",
+    "Stir in the oats until evenly coated, then fold in the chocolate chips.",
+    "Press the mixture firmly into the lined pan.",
+    "Refrigerate for at least 1 hour, then slice into squares."
+   ]
+  },
+  {
+   "id": "imxfiaod377ed",
+   "cid": "imxfiaod3ko9z",
+   "title": "Strawberry Chocolate Brownie Bites",
+   "time": "30 min",
+   "desc": "Bite-sized chocolate brownie squares topped with fresh strawberries. They make a sweet snack for sharing or packing in a lunchbox.",
+   "img": "",
+   "ing": [
+    "1/3 cup unsalted butter",
+    "1/2 cup sugar",
+    "1 egg",
+    "1 teaspoon vanilla extract",
+    "1/3 cup unsweetened cocoa powder",
+    "1/3 cup all-purpose flour",
+    "1/8 teaspoon salt",
+    "4 to 5 fresh strawberries, finely chopped"
+   ],
+   "steps": [
+    "Heat the oven to 175 C and line a small loaf pan or 8-inch pan with baking paper.",
+    "Stir the melted butter and sugar together.",
+    "Mix in the egg and vanilla.",
+    "Fold in the cocoa, flour and salt until no dry patches remain.",
+    "Spread into the pan and bake for 16 to 20 minutes, until just set.",
+    "Cool fully, cut into small bites and top each with a little chopped strawberry just before serving."
+   ]
+  }
+ ]
 }
