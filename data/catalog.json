@@ -53,6 +53,60 @@
    "price": 0,
    "free": true,
    "img": "images/col-imxfiaod3ko9z-mxfibqk1.jpg"
+  },
+  {
+   "id": "imxfl48s2rei1",
+   "name": "Meal prep",
+   "emoji": "🍽",
+   "desc": "Cook once on Sunday and eat well all week.",
+   "price": 12.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "imxfl4ojjbjee",
+   "name": "Mediterranean",
+   "emoji": "🍽",
+   "desc": "Olive oil, fish, legumes and fresh herbs.",
+   "price": 9.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "imxfl4y082buu",
+   "name": "Plant-based",
+   "emoji": "🍽",
+   "desc": "Colorful vegetable-first dishes with beans, grains and tofu.",
+   "price": 9.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "imxfl5636s7pb",
+   "name": "Power bowls",
+   "emoji": "🍽",
+   "desc": "Balanced bowls with grains, greens and a good protein.",
+   "price": 9.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "imxfl5j5aesb9",
+   "name": "Sheet-pan dinners",
+   "emoji": "🍽",
+   "desc": "One tray, minimal cleanup, real food.",
+   "price": 7.99,
+   "free": false,
+   "img": ""
+  },
+  {
+   "id": "imxfl5tvtkhz0",
+   "name": "15-minute lunches",
+   "emoji": "🍽",
+   "desc": "Fast, fresh lunches for busy days.",
+   "price": 7.99,
+   "free": false,
+   "img": ""
   }
  ],
  "recipes": [
@@ -180,6 +234,198 @@
     "Spread into the pan and bake for 16 to 20 minutes, until just set.",
     "Cool fully, cut into small bites and top each with a little chopped strawberry just before serving."
    ]
+  },
+  {
+   "id": "imxfl48s21fxu",
+   "cid": "imxfl48s2rei1",
+   "title": "Big-batch lentil bolognese",
+   "time": "40 min",
+   "desc": "Serves 6. A rich vegetable and lentil sauce that freezes beautifully.",
+   "img": ""
+  },
+  {
+   "id": "imxfl48s25cbt",
+   "cid": "imxfl48s2rei1",
+   "title": "Chicken, broccoli and sweet potato prep boxes",
+   "time": "45 min",
+   "desc": "Serves 4. Roasted chicken, broccoli and sweet potato that reheat well all week.",
+   "img": ""
+  },
+  {
+   "id": "imxfl48s2a5bj",
+   "cid": "imxfl48s2rei1",
+   "title": "Chickpea quinoa salad jars",
+   "time": "20 min",
+   "desc": "Makes 4 jars. Layered jars that stay fresh for four days.",
+   "img": ""
+  },
+  {
+   "id": "imxfl48s2kd6m",
+   "cid": "imxfl48s2rei1",
+   "title": "Veggie-packed egg muffins",
+   "time": "30 min",
+   "desc": "Makes 12. Grab-and-go egg bites with spinach, pepper and feta.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4ojjf9t9",
+   "cid": "imxfl4ojjbjee",
+   "title": "Baked cod with tomatoes and olives",
+   "time": "30 min",
+   "desc": "Serves 2. Flaky cod baked over juicy tomatoes, olives and capers.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4ojj34rg",
+   "cid": "imxfl4ojjbjee",
+   "title": "Greek chicken souvlaki bowls",
+   "time": "35 min",
+   "desc": "Serves 4. Marinated chicken with tzatziki, tomatoes and grains.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4ojjvn2f",
+   "cid": "imxfl4ojjbjee",
+   "title": "Lemony chickpea, cucumber and feta salad",
+   "time": "10 min",
+   "desc": "Serves 2. A bright, crunchy salad that works as lunch or a side.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4ojj8mwb",
+   "cid": "imxfl4ojjbjee",
+   "title": "Shakshuka",
+   "time": "30 min",
+   "desc": "Serves 2 to 3. Eggs poached in a spiced tomato and pepper sauce.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4y08czli",
+   "cid": "imxfl4y082buu",
+   "title": "Black bean sweet potato tacos",
+   "time": "35 min",
+   "desc": "Serves 4 (8 tacos). Roasted sweet potato and black beans with avocado and lime.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4y08yaxr",
+   "cid": "imxfl4y082buu",
+   "title": "Chickpea coconut curry",
+   "time": "30 min",
+   "desc": "Serves 4. A creamy, gently spiced curry with chickpeas and spinach.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4y08xchz",
+   "cid": "imxfl4y082buu",
+   "title": "Crispy tofu stir-fry",
+   "time": "25 min",
+   "desc": "Serves 2. Golden tofu tossed with broccoli and peppers in a garlicky soy glaze.",
+   "img": ""
+  },
+  {
+   "id": "imxfl4y08jnm1",
+   "cid": "imxfl4y082buu",
+   "title": "Veggie-loaded peanut noodles",
+   "time": "20 min",
+   "desc": "Serves 2. Chewy noodles with crunchy vegetables in a creamy peanut sauce.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5636g9sj",
+   "cid": "imxfl5636s7pb",
+   "title": "Burrito bowl with lime rice",
+   "time": "30 min",
+   "desc": "Serves 2. Fresh, zesty and fully plant-based.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5636capb",
+   "cid": "imxfl5636s7pb",
+   "title": "Peanut chicken bowl",
+   "time": "30 min",
+   "desc": "Serves 2. Seared chicken with crunchy slaw and a quick peanut sauce.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5636hxpk",
+   "cid": "imxfl5636s7pb",
+   "title": "Roasted chickpea Buddha bowl",
+   "time": "35 min",
+   "desc": "Serves 2. Crispy chickpeas, sweet potato and kale with lemony tahini sauce.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5636nrjo",
+   "cid": "imxfl5636s7pb",
+   "title": "Salmon avocado rice bowl",
+   "time": "25 min",
+   "desc": "Serves 2. A sushi-style bowl with roasted salmon, avocado and crunchy vegetables.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5j5a6wbu",
+   "cid": "imxfl5j5aesb9",
+   "title": "Sheet-pan chicken fajitas",
+   "time": "35 min",
+   "desc": "Serves 4. Spiced chicken and peppers roasted together on one tray.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5j5a39oi",
+   "cid": "imxfl5j5aesb9",
+   "title": "Sheet-pan chicken sausage and vegetables",
+   "time": "30 min",
+   "desc": "Serves 4. An easy weeknight tray with zucchini, peppers and broccoli.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5j5a5vvy",
+   "cid": "imxfl5j5aesb9",
+   "title": "Sheet-pan harissa chickpeas and cauliflower",
+   "time": "35 min",
+   "desc": "Serves 2 to 3. Spicy roasted vegetables with cooling yogurt.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5j5as2ra",
+   "cid": "imxfl5j5aesb9",
+   "title": "Sheet-pan salmon, asparagus and potatoes",
+   "time": "30 min",
+   "desc": "Serves 2. A complete dinner on one tray with lemon and dill.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5tvt93pb",
+   "cid": "imxfl5tvtkhz0",
+   "title": "Avocado chickpea smash sandwiches",
+   "time": "10 min",
+   "desc": "Serves 2. A creamy, filling vegetarian sandwich with no cooking.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5tvtwavl",
+   "cid": "imxfl5tvtkhz0",
+   "title": "Egg fried rice with peas",
+   "time": "15 min",
+   "desc": "Serves 2. Quick fried rice that is perfect for using up leftover rice.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5tvte8eo",
+   "cid": "imxfl5tvtkhz0",
+   "title": "Greek salad pita pockets",
+   "time": "10 min",
+   "desc": "Serves 2. Crunchy vegetables, olives and feta stuffed into warm pita.",
+   "img": ""
+  },
+  {
+   "id": "imxfl5tvtdbox",
+   "cid": "imxfl5tvtkhz0",
+   "title": "Warm white bean and tomato toast",
+   "time": "12 min",
+   "desc": "Serves 2. Garlicky beans and juicy tomatoes piled on crusty toast.",
+   "img": ""
   }
  ]
 }
